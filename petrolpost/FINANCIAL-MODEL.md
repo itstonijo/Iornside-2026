@@ -4,6 +4,20 @@
 own quotes before relying on them. Assumes sole trader, not GST-registered
 (turnover under $75k), so no GST is added or claimed.*
 
+> **There is now a working spreadsheet: [financial-model.xlsx](financial-model.xlsx).**
+> It carries everything on this page as live formulas — change the blue input
+> cells and break-even, contribution and the 12-month projection all recalculate.
+> Use the spreadsheet for anything you're actually deciding on; this page is the
+> explanation of what it's doing.
+>
+> **The spreadsheet also fixes an omission on this page:** the projection below
+> costs materials, postage and tools, but never costs the **artwork**. You have
+> to commission original art for every drop — it's the whole basis of the IP
+> strategy in [LEGAL-AND-IP.md](LEGAL-AND-IP.md) — and at roughly $700 a drop
+> that's **$6,000–14,000 in year one**, the single largest cost in the business.
+> See §6 below and the cost table in
+> [EDITORIAL-CALENDAR.md](EDITORIAL-CALENDAR.md).
+
 ---
 
 ## 1. Cost to produce one drop (COGS)
@@ -91,6 +105,14 @@ mix of monthly/annual/gift. Marketing spend ramps as revenue allows.
 profit — at which point you cross the **$75k GST threshold** and should register
 for GST and likely move to a **Pty Ltd** structure.
 
+> ⚠️ **The "Net" column above excludes artwork** (~$700/drop, see §6). Subtract
+> roughly $700 from every month and the shape of the year changes: months 1–2
+> are losses of a few hundred dollars each, you don't turn a monthly profit
+> until around month 3, and cumulative profit stays negative until about month
+> 5. Year-one profit lands near **$22,000**, not the ~$60,000 this table
+> implies. The [spreadsheet](financial-model.xlsx) has it costed correctly —
+> trust that over this table.
+
 > These are planning numbers to pressure-test the model, **not** a forecast.
 > Growth depends almost entirely on how well the marketing (organic video)
 > works. Rerun this sheet with your real printer quotes and real churn once you
@@ -98,7 +120,36 @@ for GST and likely move to a **Pty Ltd** structure.
 
 ---
 
-## 6. Levers that most improve the numbers
+## 6. The cost this page originally left out — artwork
+
+Sections 1–5 cost the *printing* of each drop but not the *creating* of it. You
+cannot legally build this business on imagery you don't own, so every drop needs
+commissioned artwork with full rights assigned:
+
+| Per drop | Cheap month | Expensive month |
+|----------|-------------|-----------------|
+| Artwork print (rights assigned) | $150–300 | $400–800 |
+| Blueprint / cutaway | $100–200 | $200–400 |
+| Photography (licensed or your own) | $0–150 | $150–500 |
+| **Total** | **$250–650** | **$750–1,700** |
+
+At a blended **~$700/drop**, that's **~$8,400 in year one** — more than every
+other fixed cost combined, and enough to move true break-even from ~9
+subscribers to roughly **58**. The spreadsheet models this properly.
+
+Three things make it bearable:
+
+1. **It's an asset, not an expense.** You own the art outright and forever. It's
+   what makes back-issues, framed prints and year-two reprints almost pure
+   margin.
+2. **Package-rate one illustrator** for all twelve drops rather than
+   commissioning ad hoc.
+3. **Alternate cheap and expensive months** — the running order in
+   [EDITORIAL-CALENDAR.md](EDITORIAL-CALENDAR.md) already does this deliberately.
+
+---
+
+## 7. Levers that most improve the numbers
 
 1. **Push annual prepay** — better cash flow, lower churn, fewer payment fees.
 2. **Cut COGS at scale** — bulk print runs and negotiated rates can nearly halve

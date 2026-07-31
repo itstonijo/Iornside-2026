@@ -114,3 +114,6 @@ h2{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;letter-spacing:-.01em;ma
 .footer a{color:var(--muted)}
 .footer a:hover{color:var(--ink)}
 .disclaimer{font-size:.78rem;color:#71717a;margin-top:10px;max-width:680px}
+.footer-links{font-size:.82rem;color:#71717a;margin-top:14px}
+.footer-links a{color:#a1a1aa;text-decoration:none}
+.footer-links a:hover{color:#fff;text-decoration:underline}
