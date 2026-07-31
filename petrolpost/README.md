@@ -46,6 +46,9 @@ Full step-by-step with official links: **[STARTUP-CHECKLIST.md](STARTUP-CHECKLIS
 | [SUPPLIERS-AND-TOOLS.md](SUPPLIERS-AND-TOOLS.md) | Australian printers, packaging, platform, payments, shipping |
 | [LEGAL-AND-IP.md](LEGAL-AND-IP.md) | **Read this** — car trademarks, image rights, subscription/consumer law |
 | [MARKETING-LAUNCH-PLAN.md](MARKETING-LAUNCH-PLAN.md) | How to get the first 100 subscribers |
+| [EDITORIAL-CALENDAR.md](EDITORIAL-CALENDAR.md) | The first 12 hero cars, sequenced, with story angles and per-car IP risk |
+| [financial-model.xlsx](financial-model.xlsx) | The working spreadsheet — change the blue cells, everything recalculates |
+| [policies/](policies/) | Templates for the five policies you must publish before you sell |
 | [site/index.html](site/index.html) | A launch-ready landing page (open it in a browser) |
 
 ---
