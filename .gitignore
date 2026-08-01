@@ -1,2 +1,6 @@
 screenshot.png
 screenshot-full.png
+
+__pycache__/
+*.pyc
+.env
